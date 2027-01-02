@@ -1476,5 +1476,19 @@
   "edge": -0.0548,
   "kind": "watch",
   "recorded": "2027-01-01T13:37+00:00"
+ },
+ {
+  "id": "2027-01-04|Betis|Alaves",
+  "date": "2027-01-04",
+  "league": "SP1",
+  "home": "Betis",
+  "away": "Alaves",
+  "market": "away",
+  "p": 0.2139,
+  "q": 0.2045,
+  "odds": 4.59,
+  "edge": -0.0182,
+  "kind": "watch",
+  "recorded": "2027-01-02T12:10+00:00"
  }
 ]
